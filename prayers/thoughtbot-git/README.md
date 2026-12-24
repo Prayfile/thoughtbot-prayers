@@ -1,7 +1,0 @@
-# prayfile/thoughtbot-git
-
-thoughtbot git guide as pray fragment and skill
-
-Exports:
-- `guidance`
-- `skill`

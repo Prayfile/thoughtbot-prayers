@@ -1,0 +1,67 @@
+{
+  "name": "thoughtbot/graphql",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "artifact": "v1/artifacts/thoughtbot/graphql/0.1.0/thoughtbot-graphql-0.1.0.praypkg",
+      "artifact_hash": "sha256:e49ee27c0bba68fb1f95e2d1339c95f00bc656af04adbbcbefac9961aa9bc539",
+      "tree_hash": "sha256:d64a9d395b42894b201c2ea0f432709d8008b095bc69de06b597128c6452c3fd",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance",
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798128541,
+      "signature": "sha256:7442c1f625d1ec358b7b0f439b37ab7ef0f1d4d020ac44adc102e99bf99077ff",
+      "derived_metadata": {
+        "summary": "thoughtbot graphql guide as pray fragment and skill — Converted from thoughtbot/guides/graphql.",
+        "topics": [
+          "graphql",
+          "thoughtbot",
+          "https",
+          "user",
+          "client"
+        ],
+        "categories": [
+          "automation",
+          "documentation"
+        ],
+        "possible_effects": [
+          "clarifies usage",
+          "reduces manual steps"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              42,
+              30,
+              15,
+              36,
+              36,
+              23,
+              18,
+              16,
+              22,
+              26,
+              25,
+              18,
+              19,
+              28,
+              95,
+              28
+            ]
+          }
+        ],
+        "file_count": 4,
+        "character_count": 5014,
+        "token_count": 477
+      }
+    }
+  ]
+}

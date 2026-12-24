@@ -1,0 +1,67 @@
+{
+  "name": "thoughtbot/web-performance",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "artifact": "v1/artifacts/thoughtbot/web-performance/0.1.0/thoughtbot-web-performance-0.1.0.praypkg",
+      "artifact_hash": "sha256:151b7078a20410f09f820a2a8986daeb6410e55e4cc3296d2b703f080e280875",
+      "tree_hash": "sha256:0b6faec375932c6d1aafd7cdaa3707ebf5b074df00eecb9e193ea00011f02e04",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance",
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798128541,
+      "signature": "sha256:488916a7fcb098d2a43cd243216e3d0d4f09dcdfa12919bc7b5cc5717a5bab47",
+      "derived_metadata": {
+        "summary": "thoughtbot web-performance guide as pray fragment and skill — Converted from thoughtbot/guides/web-performance.",
+        "topics": [
+          "performance",
+          "lighthouse",
+          "thoughtbot",
+          "google",
+          "https"
+        ],
+        "categories": [
+          "automation",
+          "documentation"
+        ],
+        "possible_effects": [
+          "clarifies usage",
+          "reduces manual steps"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              21,
+              15,
+              9,
+              22,
+              12,
+              6,
+              8,
+              15,
+              5,
+              6,
+              39,
+              21,
+              18,
+              4,
+              25,
+              19
+            ]
+          }
+        ],
+        "file_count": 4,
+        "character_count": 2687,
+        "token_count": 245
+      }
+    }
+  ]
+}

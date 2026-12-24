@@ -1,0 +1,30 @@
+Package::Specification.new do |spec|
+  spec.name = "thoughtbot/email"
+  spec.version = "0.1.0"
+  spec.summary = "thoughtbot email guide as pray fragment and skill"
+  spec.description = "Converted from thoughtbot/guides/email."
+  spec.authors = ["thoughtbot", "Prayfile"]
+  spec.maintainers = ["Prayfile"]
+  spec.license = "CC-BY-3.0"
+  spec.homepage = "https://github.com/Prayfile/thoughtbot-prayers"
+  spec.source_code_uri = "https://github.com/thoughtbot/guides/tree/main/email"
+  spec.prayfile_version = ">= 1.27"
+  spec.files = [
+    "README.md",
+    "exports/guidance.md",
+    "skills/thoughtbot-email/SKILL.md",
+    "skills/thoughtbot-email/references/guide.md"
+  ]
+  spec.exports = {
+    "guidance" => {
+      type: "fragment",
+      path: "exports/guidance.md",
+      summary: "Standing thoughtbot email rules"
+    },
+    "skill" => {
+      type: "folder",
+      path: "skills/thoughtbot-email",
+      summary: "Full thoughtbot email guide, samples, and workflows"
+    }
+  }
+end

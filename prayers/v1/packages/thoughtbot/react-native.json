@@ -1,0 +1,67 @@
+{
+  "name": "thoughtbot/react-native",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "artifact": "v1/artifacts/thoughtbot/react-native/0.1.0/thoughtbot-react-native-0.1.0.praypkg",
+      "artifact_hash": "sha256:a97093fad24990ff5ff1fb7fa96cf7d03305fc911ac21c351395b71d361a9fa6",
+      "tree_hash": "sha256:425ac3c966f472a371d38b853aba8388666d213f916aaaf1c364be07b187ed95",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance",
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798128541,
+      "signature": "sha256:e4a4101b0e3aff6d61ca872d56dba3bf7ce58bb99286ff9d936443c7587b2fd6",
+      "derived_metadata": {
+        "summary": "thoughtbot react-native guide as pray fragment and skill — Converted from thoughtbot/guides/react-native.",
+        "topics": [
+          "react",
+          "native",
+          "https",
+          "prefer",
+          "thoughtbot"
+        ],
+        "categories": [
+          "automation",
+          "documentation"
+        ],
+        "possible_effects": [
+          "clarifies usage",
+          "reduces manual steps"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              32,
+              9,
+              42,
+              16,
+              24,
+              20,
+              23,
+              56,
+              11,
+              22,
+              33,
+              26,
+              22,
+              34,
+              64,
+              20
+            ]
+          }
+        ],
+        "file_count": 4,
+        "character_count": 4502,
+        "token_count": 454
+      }
+    }
+  ]
+}

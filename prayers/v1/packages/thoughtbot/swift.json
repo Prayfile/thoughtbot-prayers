@@ -1,0 +1,67 @@
+{
+  "name": "thoughtbot/swift",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "artifact": "v1/artifacts/thoughtbot/swift/0.1.0/thoughtbot-swift-0.1.0.praypkg",
+      "artifact_hash": "sha256:5aaf4ef25f6eed8111da63ab4bbad1a367c5fa4a88be3505cb91d90125f533ec",
+      "tree_hash": "sha256:f4b4b0bd9d815fde2660facf8c6efeab5e0789e267d5978ee45c3ad956aa3a4b",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance",
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798128541,
+      "signature": "sha256:06a60a34f8f7f80107f45250d4657f7e6e3fb60054146950d4f0bfb1fa8d39c3",
+      "derived_metadata": {
+        "summary": "thoughtbot swift guide as pray fragment and skill — Converted from thoughtbot/guides/swift.",
+        "topics": [
+          "return",
+          "when",
+          "swift",
+          "thoughtbot",
+          "prefer"
+        ],
+        "categories": [
+          "automation",
+          "documentation"
+        ],
+        "possible_effects": [
+          "clarifies usage",
+          "reduces manual steps"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              39,
+              29,
+              41,
+              36,
+              39,
+              23,
+              35,
+              36,
+              40,
+              25,
+              29,
+              16,
+              25,
+              38,
+              23,
+              38
+            ]
+          }
+        ],
+        "file_count": 5,
+        "character_count": 5750,
+        "token_count": 512
+      }
+    }
+  ]
+}

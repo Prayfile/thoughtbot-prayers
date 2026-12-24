@@ -1,0 +1,7 @@
+# thoughtbot/security
+
+thoughtbot security guide as pray fragment and skill
+
+Exports:
+- `guidance`
+- `skill`

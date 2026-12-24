@@ -1,0 +1,65 @@
+{
+  "name": "thoughtbot/principles",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "artifact": "v1/artifacts/thoughtbot/principles/0.1.0/thoughtbot-principles-0.1.0.praypkg",
+      "artifact_hash": "sha256:56f382197d40ea8bb49fa102c6eeddeaaf1cc1e758a7fb87bbefe3eb326a9152",
+      "tree_hash": "sha256:0decb8322e071be967a69e83bf10b4c3ee365b560b2dbe831fb9ef2b6561605e",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance",
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798128541,
+      "signature": "sha256:ef3c9aa4069b9845c645aaa99c5fad035c5aec6336d10eb6eabf69fe165645c4",
+      "derived_metadata": {
+        "summary": "High-level thoughtbot guide principles — Converted from the thoughtbot/guides root README.",
+        "topics": [
+          "thoughtbot",
+          "good",
+          "reason",
+          "guides",
+          "principles"
+        ],
+        "categories": [
+          "documentation"
+        ],
+        "possible_effects": [
+          "clarifies usage"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              50,
+              20,
+              19,
+              24,
+              26,
+              18,
+              17,
+              39,
+              16,
+              20,
+              11,
+              11,
+              14,
+              17,
+              32,
+              32
+            ]
+          }
+        ],
+        "file_count": 4,
+        "character_count": 4068,
+        "token_count": 366
+      }
+    }
+  ]
+}

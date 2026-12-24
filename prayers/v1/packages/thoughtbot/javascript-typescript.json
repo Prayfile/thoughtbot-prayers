@@ -1,0 +1,67 @@
+{
+  "name": "thoughtbot/javascript-typescript",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "artifact": "v1/artifacts/thoughtbot/javascript-typescript/0.1.0/thoughtbot-javascript-typescript-0.1.0.praypkg",
+      "artifact_hash": "sha256:53930a55e7f2f14f16ee8fad32b93738a77ccba73b94a6971cf0149057495e04",
+      "tree_hash": "sha256:22e50794953d92b4ce64566e432a81f68d4462aed763e2d347c7389284637c9f",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance",
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798128541,
+      "signature": "sha256:347a442be2fc645ed6b3b0901a8e878670885a9ef2f7b10715eb27534a98c640",
+      "derived_metadata": {
+        "summary": "thoughtbot javascript-typescript guide as pray fragment and skill — Converted from thoughtbot/guides/javascript-typescript.",
+        "topics": [
+          "prefer",
+          "over",
+          "avoid",
+          "typescript",
+          "type"
+        ],
+        "categories": [
+          "automation",
+          "documentation"
+        ],
+        "possible_effects": [
+          "clarifies usage",
+          "reduces manual steps"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              22,
+              25,
+              41,
+              47,
+              30,
+              23,
+              46,
+              53,
+              18,
+              21,
+              27,
+              26,
+              29,
+              27,
+              22,
+              55
+            ]
+          }
+        ],
+        "file_count": 6,
+        "character_count": 9101,
+        "token_count": 512
+      }
+    }
+  ]
+}

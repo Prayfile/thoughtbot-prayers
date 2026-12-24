@@ -1,0 +1,67 @@
+{
+  "name": "thoughtbot/postgres",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "artifact": "v1/artifacts/thoughtbot/postgres/0.1.0/thoughtbot-postgres-0.1.0.praypkg",
+      "artifact_hash": "sha256:02cee24538cf50b9acd219838ca86c9fbbf9a9f86abdff3fb35eebfe9e179cb1",
+      "tree_hash": "sha256:b075b0d20036f9f19f3fe1964cb1d60b6c5c7ca8daf432a1f6e6e1f05b05bebf",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance",
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798128541,
+      "signature": "sha256:9e5ceac281d45b31c7c93f4d9edf8dd40914bc442972b6cdf60f7aec23688c05",
+      "derived_metadata": {
+        "summary": "thoughtbot postgres guide as pray fragment and skill — Converted from thoughtbot/guides/postgres.",
+        "topics": [
+          "postgres",
+          "thoughtbot",
+          "indexes",
+          "index",
+          "avoid"
+        ],
+        "categories": [
+          "automation",
+          "documentation"
+        ],
+        "possible_effects": [
+          "clarifies usage",
+          "reduces manual steps"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              26,
+              14,
+              18,
+              11,
+              9,
+              10,
+              12,
+              15,
+              10,
+              17,
+              5,
+              15,
+              8,
+              8,
+              7,
+              10
+            ]
+          }
+        ],
+        "file_count": 4,
+        "character_count": 1994,
+        "token_count": 195
+      }
+    }
+  ]
+}

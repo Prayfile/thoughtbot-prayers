@@ -1,0 +1,71 @@
+{
+  "name": "thoughtbot/testing-rspec",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "artifact": "v1/artifacts/thoughtbot/testing-rspec/0.1.0/thoughtbot-testing-rspec-0.1.0.praypkg",
+      "artifact_hash": "sha256:7d0a2cbe004b0d40c9e12d8e75ae6e4ad0c21363e9b664fd8567db3bbd362e8c",
+      "tree_hash": "sha256:e2737e1bcd780f20dc6ac8f022fbf2f69dc6dfb5391b056e5aa2d5514abf5c6d",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance",
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798128541,
+      "signature": "sha256:70f0d763658a40614b328797664e362052448a2bf0252308704c94a1f198b3a8",
+      "derived_metadata": {
+        "summary": "thoughtbot testing-rspec guide as pray fragment and skill — Converted from thoughtbot/guides/testing-rspec.",
+        "topics": [
+          "rspec",
+          "describe",
+          "thoughtbot",
+          "avoid",
+          "report"
+        ],
+        "categories": [
+          "automation",
+          "documentation",
+          "security",
+          "testing"
+        ],
+        "possible_effects": [
+          "clarifies usage",
+          "improves validation",
+          "surfaces trust-sensitive behavior",
+          "reduces manual steps"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              61,
+              23,
+              41,
+              17,
+              51,
+              40,
+              27,
+              20,
+              28,
+              33,
+              26,
+              41,
+              19,
+              13,
+              30,
+              42
+            ]
+          }
+        ],
+        "file_count": 8,
+        "character_count": 12303,
+        "token_count": 512
+      }
+    }
+  ]
+}

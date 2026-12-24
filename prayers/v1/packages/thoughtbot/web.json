@@ -1,0 +1,67 @@
+{
+  "name": "thoughtbot/web",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "artifact": "v1/artifacts/thoughtbot/web/0.1.0/thoughtbot-web-0.1.0.praypkg",
+      "artifact_hash": "sha256:12fa366b3c5e809c6c90cce6014b70d0901758480bba3c4e8b81e731dc8f36d7",
+      "tree_hash": "sha256:3d0cf153f584cf04773f9c35f432d0eecc2ca09cab9effa8e1478a0b1424115e",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance",
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798128541,
+      "signature": "sha256:837a71182353ada4638d29150f2b98309f4d5e9a72b0c1754f0cdc8fd98b1d46",
+      "derived_metadata": {
+        "summary": "thoughtbot web guide as pray fragment and skill — Converted from thoughtbot/guides/web.",
+        "topics": [
+          "thoughtbot",
+          "when",
+          "avoid",
+          "browsers",
+          "guide"
+        ],
+        "categories": [
+          "automation",
+          "documentation"
+        ],
+        "possible_effects": [
+          "clarifies usage",
+          "reduces manual steps"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              19,
+              7,
+              12,
+              11,
+              9,
+              12,
+              3,
+              11,
+              3,
+              6,
+              8,
+              11,
+              6,
+              6,
+              9,
+              11
+            ]
+          }
+        ],
+        "file_count": 4,
+        "character_count": 1456,
+        "token_count": 144
+      }
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "name": "thoughtbot/testing-jest",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "artifact": "v1/artifacts/thoughtbot/testing-jest/0.1.0/thoughtbot-testing-jest-0.1.0.praypkg",
+      "artifact_hash": "sha256:3dfe9bedd537fbbfc19d1e171374dbc24c595e65457e323c0b5bb39282a827c5",
+      "tree_hash": "sha256:84e597797242a77a13aad6f04521b6a7b6078b53f34b9b772ccde0a983fa4911",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance",
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798128541,
+      "signature": "sha256:10382553560dfb059a4c49852973c9edcc0a887438dc4ffa46283ca870925bd0",
+      "derived_metadata": {
+        "summary": "thoughtbot testing-jest guide as pray fragment and skill — Converted from thoughtbot/guides/testing-jest.",
+        "topics": [
+          "testing",
+          "jest",
+          "react",
+          "library",
+          "thoughtbot"
+        ],
+        "categories": [
+          "automation",
+          "documentation",
+          "testing"
+        ],
+        "possible_effects": [
+          "clarifies usage",
+          "improves validation",
+          "reduces manual steps"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              26,
+              10,
+              15,
+              13,
+              15,
+              35,
+              12,
+              44,
+              11,
+              22,
+              12,
+              11,
+              8,
+              17,
+              18,
+              55
+            ]
+          }
+        ],
+        "file_count": 4,
+        "character_count": 2943,
+        "token_count": 324
+      }
+    }
+  ]
+}

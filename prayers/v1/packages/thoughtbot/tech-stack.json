@@ -1,0 +1,67 @@
+{
+  "name": "thoughtbot/tech-stack",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "artifact": "v1/artifacts/thoughtbot/tech-stack/0.1.0/thoughtbot-tech-stack-0.1.0.praypkg",
+      "artifact_hash": "sha256:f024bb604fdc9050fb4cfe63b4ad0a7545081c157a01dec054c0d885c80c7327",
+      "tree_hash": "sha256:271bb92131e24a777a20e19d73deca8866511331dadcb47101a8e97225816555",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance",
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798128541,
+      "signature": "sha256:4359368923e341e34ec1212e95fe21afb6cf5dcddb6265778f7250a05ebac515",
+      "derived_metadata": {
+        "summary": "thoughtbot tech-stack guide as pray fragment and skill — Converted from thoughtbot/guides/tech-stack.",
+        "topics": [
+          "when",
+          "stack",
+          "thoughtbot",
+          "applications",
+          "building"
+        ],
+        "categories": [
+          "automation",
+          "documentation"
+        ],
+        "possible_effects": [
+          "clarifies usage",
+          "reduces manual steps"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              34,
+              26,
+              33,
+              31,
+              25,
+              43,
+              24,
+              42,
+              6,
+              31,
+              32,
+              33,
+              21,
+              37,
+              68,
+              26
+            ]
+          }
+        ],
+        "file_count": 4,
+        "character_count": 6808,
+        "token_count": 512
+      }
+    }
+  ]
+}

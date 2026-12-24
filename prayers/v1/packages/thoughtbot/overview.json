@@ -1,0 +1,61 @@
+{
+  "name": "thoughtbot/overview",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "artifact": "v1/artifacts/thoughtbot/overview/0.1.0/thoughtbot-overview-0.1.0.praypkg",
+      "artifact_hash": "sha256:44faa2cfeefbb4478729227dba4e20dc6969aec875c91651b453cb70eb3640bd",
+      "tree_hash": "sha256:5d357c743056f37390f4581eeffea17feaf5d937d0fc2fbdfc3edb9500a5ff62",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798128541,
+      "signature": "sha256:26de40ba35e2afc1a90dbf46ca9b99891e36fd3a5e340e75ff368ebafe221c37",
+      "derived_metadata": {
+        "summary": "Catalog of packages in this repository — Lists packages published by this repository.",
+        "topics": [
+          "thoughtbot",
+          "fragment",
+          "guide",
+          "skill",
+          "pray"
+        ],
+        "categories": [
+          "documentation"
+        ],
+        "possible_effects": [
+          "clarifies usage"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              79,
+              7,
+              4,
+              41,
+              6,
+              44,
+              6,
+              9,
+              3,
+              10,
+              4,
+              6,
+              71,
+              8,
+              17,
+              7
+            ]
+          }
+        ],
+        "file_count": 2,
+        "character_count": 3066,
+        "token_count": 322
+      }
+    }
+  ]
+}

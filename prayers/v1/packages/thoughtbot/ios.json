@@ -1,0 +1,67 @@
+{
+  "name": "thoughtbot/ios",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "artifact": "v1/artifacts/thoughtbot/ios/0.1.0/thoughtbot-ios-0.1.0.praypkg",
+      "artifact_hash": "sha256:9492dd0a2a35efdc8ecf605514621d736b0a347af9c1d7c71bacfaffeb9b9d6d",
+      "tree_hash": "sha256:30ac6b477a5821b551096204a1038452b1d0ba6819f01b2815ac889340195772",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance",
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798128541,
+      "signature": "sha256:aae58b0b27b66957770f06d9763dcf193532ddefa366ed54ce0f5669ff417b60",
+      "derived_metadata": {
+        "summary": "thoughtbot ios guide as pray fragment and skill — Converted from thoughtbot/guides/ios.",
+        "topics": [
+          "thoughtbot",
+          "review",
+          "code",
+          "that",
+          "console"
+        ],
+        "categories": [
+          "automation",
+          "documentation"
+        ],
+        "possible_effects": [
+          "clarifies usage",
+          "reduces manual steps"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              20,
+              9,
+              12,
+              20,
+              15,
+              16,
+              11,
+              8,
+              10,
+              17,
+              17,
+              5,
+              8,
+              15,
+              24,
+              10
+            ]
+          }
+        ],
+        "file_count": 4,
+        "character_count": 2418,
+        "token_count": 217
+      }
+    }
+  ]
+}

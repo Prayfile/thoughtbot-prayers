@@ -1,0 +1,67 @@
+{
+  "name": "thoughtbot/open-source",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "artifact": "v1/artifacts/thoughtbot/open-source/0.1.0/thoughtbot-open-source-0.1.0.praypkg",
+      "artifact_hash": "sha256:8d6a291e64b9e3a3ca473865661a5f41be439540276adeceefc1be6cb9593e8a",
+      "tree_hash": "sha256:5e1ff6212b2635fdcbed041fa2397789dd77bb4ea5382086b8e7f003c40e56e9",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance",
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798128541,
+      "signature": "sha256:fd346aae078647e9b9eb96aec0751656d7b4f322a018efb1bcd7eeabfd032833",
+      "derived_metadata": {
+        "summary": "thoughtbot open-source guide as pray fragment and skill — Converted from thoughtbot/guides/open-source.",
+        "topics": [
+          "source",
+          "open",
+          "thoughtbot",
+          "console",
+          "code"
+        ],
+        "categories": [
+          "automation",
+          "documentation"
+        ],
+        "possible_effects": [
+          "clarifies usage",
+          "reduces manual steps"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              19,
+              16,
+              6,
+              27,
+              4,
+              13,
+              8,
+              7,
+              10,
+              8,
+              6,
+              7,
+              7,
+              9,
+              4,
+              10
+            ]
+          }
+        ],
+        "file_count": 4,
+        "character_count": 1633,
+        "token_count": 161
+      }
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "name": "thoughtbot/code-review",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "artifact": "v1/artifacts/thoughtbot/code-review/0.1.0/thoughtbot-code-review-0.1.0.praypkg",
+      "artifact_hash": "sha256:d16cf93e55b692ff08254c5c72364a2b96599d5f33ad1fb011858bfbb125105d",
+      "tree_hash": "sha256:3c1012880f94c4497dfd52e643865666f1cb6187ad9bf32d3429c1601f2420a2",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance",
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798128541,
+      "signature": "sha256:c990080421b8ef7cfcf57bdf011795088fe280794d7d5313a61f934bb0d66a6e",
+      "derived_metadata": {
+        "summary": "thoughtbot code-review guide as pray fragment and skill — Converted from thoughtbot/guides/code-review.",
+        "topics": [
+          "code",
+          "that",
+          "author",
+          "avoid",
+          "pull"
+        ],
+        "categories": [
+          "automation",
+          "documentation",
+          "security"
+        ],
+        "possible_effects": [
+          "clarifies usage",
+          "surfaces trust-sensitive behavior",
+          "reduces manual steps"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              39,
+              25,
+              45,
+              33,
+              40,
+              30,
+              37,
+              33,
+              27,
+              31,
+              19,
+              31,
+              36,
+              21,
+              31,
+              34
+            ]
+          }
+        ],
+        "file_count": 4,
+        "character_count": 12716,
+        "token_count": 512
+      }
+    }
+  ]
+}

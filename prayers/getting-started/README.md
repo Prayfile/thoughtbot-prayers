@@ -1,4 +1,4 @@
-# prayfile/getting-started
+# thoughtbot/getting-started
 
 Install pray and consume this catalog from a Prayfile
 

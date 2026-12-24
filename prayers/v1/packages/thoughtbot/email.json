@@ -1,0 +1,67 @@
+{
+  "name": "thoughtbot/email",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "artifact": "v1/artifacts/thoughtbot/email/0.1.0/thoughtbot-email-0.1.0.praypkg",
+      "artifact_hash": "sha256:a6f45f6bd5a132e579feb52bd6285614373282c238356b8f542cc7ba7dabbab4",
+      "tree_hash": "sha256:d3561e5a698a2148b202deb1c0918103949b92fe33a83397644880a6f9e54a12",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance",
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798128541,
+      "signature": "sha256:55d6abacfd8021c9c695f52008a9f7ce3756866d3f372da731190bcc4bb956c9",
+      "derived_metadata": {
+        "summary": "thoughtbot email guide as pray fragment and skill — Converted from thoughtbot/guides/email.",
+        "topics": [
+          "email",
+          "thoughtbot",
+          "amazon",
+          "guide",
+          "sendgrid"
+        ],
+        "categories": [
+          "automation",
+          "documentation"
+        ],
+        "possible_effects": [
+          "clarifies usage",
+          "reduces manual steps"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              18,
+              4,
+              20,
+              7,
+              3,
+              9,
+              3,
+              5,
+              4,
+              9,
+              10,
+              11,
+              11,
+              9,
+              15,
+              10
+            ]
+          }
+        ],
+        "file_count": 4,
+        "character_count": 1479,
+        "token_count": 148
+      }
+    }
+  ]
+}

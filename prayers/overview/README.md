@@ -1,4 +1,4 @@
-# prayfile/overview
+# thoughtbot/overview
 
 Catalog of packages in this repository
 

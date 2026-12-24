@@ -1,0 +1,67 @@
+{
+  "name": "thoughtbot/react",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "artifact": "v1/artifacts/thoughtbot/react/0.1.0/thoughtbot-react-0.1.0.praypkg",
+      "artifact_hash": "sha256:1ddbe74aef70c97142129c12a61ebfa25b817a45f8a7f65e059a70fef6766fd6",
+      "tree_hash": "sha256:190d38b9f03596f594dc2cebf5dec6684516726483a0ad6a646aee55286ff2b5",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance",
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798128541,
+      "signature": "sha256:eef2446fd84438b62525adb0b641886f37b6c81e1ecebc30fc16aa90a90bea85",
+      "derived_metadata": {
+        "summary": "thoughtbot react guide as pray fragment and skill — Converted from thoughtbot/guides/react.",
+        "topics": [
+          "react",
+          "https",
+          "typescript",
+          "docs",
+          "html"
+        ],
+        "categories": [
+          "automation",
+          "documentation"
+        ],
+        "possible_effects": [
+          "clarifies usage",
+          "reduces manual steps"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              33,
+              20,
+              37,
+              37,
+              16,
+              42,
+              49,
+              64,
+              46,
+              42,
+              14,
+              19,
+              14,
+              22,
+              38,
+              17
+            ]
+          }
+        ],
+        "file_count": 4,
+        "character_count": 4787,
+        "token_count": 510
+      }
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "name": "thoughtbot/production",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "artifact": "v1/artifacts/thoughtbot/production/0.1.0/thoughtbot-production-0.1.0.praypkg",
+      "artifact_hash": "sha256:371e4807b0dc3f4e5c69f8f205d73e4c861e2a4ed237a1af16d1167b64086d11",
+      "tree_hash": "sha256:a6ec796b61df45dfa2e1e168a456767240b949406ea09670c426454fd7150f57",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance",
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798128541,
+      "signature": "sha256:7607408a91b83da581373faa94298aa28adeaa559c7b19663866e2c49378b55a",
+      "derived_metadata": {
+        "summary": "thoughtbot production guide as pray fragment and skill — Converted from thoughtbot/guides/production.",
+        "topics": [
+          "production",
+          "domain",
+          "references",
+          "thoughtbot",
+          "heroku"
+        ],
+        "categories": [
+          "automation",
+          "documentation"
+        ],
+        "possible_effects": [
+          "clarifies usage",
+          "reduces manual steps"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              30,
+              27,
+              31,
+              23,
+              39,
+              24,
+              20,
+              34,
+              24,
+              23,
+              59,
+              42,
+              41,
+              24,
+              43,
+              28
+            ]
+          }
+        ],
+        "file_count": 13,
+        "character_count": 15930,
+        "token_count": 512
+      }
+    }
+  ]
+}

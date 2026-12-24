@@ -1,0 +1,67 @@
+{
+  "name": "thoughtbot/accessibility",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "artifact": "v1/artifacts/thoughtbot/accessibility/0.1.0/thoughtbot-accessibility-0.1.0.praypkg",
+      "artifact_hash": "sha256:f680fe839a6f4694827fca8889d144df1e54444f58b9255639bd5945ec101749",
+      "tree_hash": "sha256:11b643319c10042284adf1b09fc06bb54c4be049c1cf2c71e67607564b68646a",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance",
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798128541,
+      "signature": "sha256:390e18786fa8111d197d868d0248e25471d8a3a12394f9e7df33a0dce1f4dc06",
+      "derived_metadata": {
+        "summary": "thoughtbot accessibility guide as pray fragment and skill — Converted from thoughtbot/guides/accessibility.",
+        "topics": [
+          "ensure",
+          "wcag",
+          "that",
+          "content",
+          "browser"
+        ],
+        "categories": [
+          "automation",
+          "documentation"
+        ],
+        "possible_effects": [
+          "clarifies usage",
+          "reduces manual steps"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              30,
+              27,
+              37,
+              12,
+              43,
+              27,
+              33,
+              74,
+              32,
+              31,
+              18,
+              16,
+              31,
+              26,
+              42,
+              33
+            ]
+          }
+        ],
+        "file_count": 4,
+        "character_count": 17150,
+        "token_count": 512
+      }
+    }
+  ]
+}
