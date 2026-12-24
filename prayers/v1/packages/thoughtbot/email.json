@@ -62,6 +62,68 @@
         "character_count": 1479,
         "token_count": 148
       }
+    },
+    {
+      "version": "0.1.1",
+      "artifact": "v1/artifacts/thoughtbot/email/0.1.1/thoughtbot-email-0.1.1.praypkg",
+      "artifact_hash": "sha256:ffb91a6e23d14063833673ad24c81e81a466041b67f667fd10bd942354b7007d",
+      "tree_hash": "sha256:a1b5e6624f18bf9dd21db783757320fd6d4a4a0e12be4dab444b270e0f16e380",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance",
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798129266,
+      "signature": "sha256:cfadea63a165e84f9a91ffc2f5c53f1c4f5653e33b96e45ec7e7f00e1b0abb3b",
+      "derived_metadata": {
+        "summary": "thoughtbot email guide as pray fragment and skill — Converted from thoughtbot/guides/email.",
+        "topics": [
+          "thoughtbot",
+          "email",
+          "guide",
+          "https",
+          "skill"
+        ],
+        "categories": [
+          "automation",
+          "documentation"
+        ],
+        "possible_effects": [
+          "clarifies usage",
+          "reduces manual steps"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              26,
+              7,
+              25,
+              10,
+              6,
+              10,
+              5,
+              7,
+              7,
+              10,
+              11,
+              14,
+              16,
+              10,
+              18,
+              12
+            ]
+          }
+        ],
+        "file_count": 5,
+        "character_count": 2022,
+        "token_count": 194
+      }
     }
   ]
 }

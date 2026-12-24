@@ -1,6 +1,6 @@
 Package::Specification.new do |spec|
   spec.name = "thoughtbot/object-oriented-design"
-  spec.version = "0.1.0"
+  spec.version = "0.1.1"
   spec.summary = "thoughtbot object-oriented-design guide as pray fragment and skill"
   spec.description = "Converted from thoughtbot/guides/object-oriented-design."
   spec.authors = ["thoughtbot", "Prayfile"]
@@ -10,6 +10,7 @@ Package::Specification.new do |spec|
   spec.source_code_uri = "https://github.com/thoughtbot/guides/tree/main/object-oriented-design"
   spec.prayfile_version = ">= 1.27"
   spec.files = [
+    "LICENSE",
     "README.md",
     "exports/guidance.md",
     "skills/thoughtbot-object-oriented-design/SKILL.md",

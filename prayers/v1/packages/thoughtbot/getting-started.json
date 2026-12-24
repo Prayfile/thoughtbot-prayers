@@ -56,6 +56,62 @@
         "character_count": 485,
         "token_count": 50
       }
+    },
+    {
+      "version": "0.1.1",
+      "artifact": "v1/artifacts/thoughtbot/getting-started/0.1.1/thoughtbot-getting-started-0.1.1.praypkg",
+      "artifact_hash": "sha256:03fe923efa33452817e6995825dd34af32e2c9f1804220309453ca703d3c87e5",
+      "tree_hash": "sha256:d340dcdf58a74e82ca4f60468b944cd52032f7c86241b7903263748b3abd3c8f",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798129266,
+      "signature": "sha256:9209656361e0d8beaaad33c07d253008caecc6b6ddee5427246e9936392d37bb",
+      "derived_metadata": {
+        "summary": "Install pray and consume this catalog from a Prayfile — Consumer install notes for this pray catalog.",
+        "topics": [
+          "software",
+          "pray",
+          "catalog",
+          "install",
+          "agents"
+        ],
+        "categories": [
+          "automation"
+        ],
+        "possible_effects": [
+          "reduces manual steps"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              8,
+              6,
+              10,
+              9,
+              13,
+              20,
+              10,
+              4,
+              6,
+              5,
+              5,
+              6,
+              15,
+              12,
+              8,
+              3
+            ]
+          }
+        ],
+        "file_count": 3,
+        "character_count": 1564,
+        "token_count": 140
+      }
     }
   ]
 }

@@ -62,6 +62,68 @@
         "character_count": 2648,
         "token_count": 263
       }
+    },
+    {
+      "version": "0.1.1",
+      "artifact": "v1/artifacts/thoughtbot/android/0.1.1/thoughtbot-android-0.1.1.praypkg",
+      "artifact_hash": "sha256:2ffce1b7a519194d8dd0467f111aa71e88d011f1e14aa49834e1440bb8590274",
+      "tree_hash": "sha256:f98d25eb1f4d09bfc129d736e8f090b93e646cb103e71fba88cc38cd2a5f7f6b",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance",
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798129266,
+      "signature": "sha256:731508108896dfc92b44de28d2d62f7c4e90e2d5826dbb49e5229ee61064ba78",
+      "derived_metadata": {
+        "summary": "thoughtbot android guide as pray fragment and skill — Converted from thoughtbot/guides/android.",
+        "topics": [
+          "android",
+          "thoughtbot",
+          "prefer",
+          "layout",
+          "guide"
+        ],
+        "categories": [
+          "automation",
+          "documentation"
+        ],
+        "possible_effects": [
+          "clarifies usage",
+          "reduces manual steps"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              27,
+              12,
+              13,
+              16,
+              36,
+              14,
+              40,
+              25,
+              13,
+              20,
+              13,
+              12,
+              14,
+              19,
+              21,
+              14
+            ]
+          }
+        ],
+        "file_count": 6,
+        "character_count": 3191,
+        "token_count": 309
+      }
     }
   ]
 }

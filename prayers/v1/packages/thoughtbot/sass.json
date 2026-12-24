@@ -62,6 +62,68 @@
         "character_count": 890,
         "token_count": 90
       }
+    },
+    {
+      "version": "0.1.1",
+      "artifact": "v1/artifacts/thoughtbot/sass/0.1.1/thoughtbot-sass-0.1.1.praypkg",
+      "artifact_hash": "sha256:194b380deceb75196574ca4a75b57fc95d0836e289c72a6f99d8ebbfcb333a6b",
+      "tree_hash": "sha256:557e022a13503057920a95a632fdc369a45702a69a8134f005a9e5d9c6e3e5ee",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance",
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798129266,
+      "signature": "sha256:c3991e0aaff265d93521d8d949b6492be7d0aef82c27769522dd04d0cc17bd31",
+      "derived_metadata": {
+        "summary": "thoughtbot sass guide as pray fragment and skill — Converted from thoughtbot/guides/sass.",
+        "topics": [
+          "thoughtbot",
+          "sass",
+          "guide",
+          "skill",
+          "pray"
+        ],
+        "categories": [
+          "automation",
+          "documentation"
+        ],
+        "possible_effects": [
+          "clarifies usage",
+          "reduces manual steps"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              32,
+              7,
+              10,
+              10,
+              6,
+              7,
+              6,
+              5,
+              6,
+              5,
+              6,
+              6,
+              11,
+              5,
+              7,
+              7
+            ]
+          }
+        ],
+        "file_count": 5,
+        "character_count": 1433,
+        "token_count": 136
+      }
     }
   ]
 }

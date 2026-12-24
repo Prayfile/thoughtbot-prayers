@@ -66,6 +66,72 @@
         "character_count": 25472,
         "token_count": 512
       }
+    },
+    {
+      "version": "0.1.1",
+      "artifact": "v1/artifacts/thoughtbot/rails/0.1.1/thoughtbot-rails-0.1.1.praypkg",
+      "artifact_hash": "sha256:c7d57d12ae412868cdb8b9e12ababb906ff94e132a0ee68267e1c0df7bc1997f",
+      "tree_hash": "sha256:ca441ec6c9c2eca7fce30a4fbad572815b51c043a7ee43b6dbcb655dc3d84d6f",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance",
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798129266,
+      "signature": "sha256:50d2667ed4e235e8ae25326ef4ada36199606421748cf95bae8b9033ceb1f0e4",
+      "derived_metadata": {
+        "summary": "thoughtbot rails guide as pray fragment and skill — Converted from thoughtbot/guides/rails.",
+        "topics": [
+          "name",
+          "time",
+          "when",
+          "thoughtbot",
+          "methods"
+        ],
+        "categories": [
+          "automation",
+          "documentation",
+          "security",
+          "testing"
+        ],
+        "possible_effects": [
+          "clarifies usage",
+          "improves validation",
+          "surfaces trust-sensitive behavior",
+          "reduces manual steps"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              41,
+              38,
+              46,
+              30,
+              25,
+              35,
+              11,
+              47,
+              21,
+              29,
+              24,
+              28,
+              25,
+              13,
+              57,
+              42
+            ]
+          }
+        ],
+        "file_count": 20,
+        "character_count": 26015,
+        "token_count": 512
+      }
     }
   ]
 }

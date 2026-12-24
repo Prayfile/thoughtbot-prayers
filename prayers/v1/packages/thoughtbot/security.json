@@ -64,6 +64,70 @@
         "character_count": 35499,
         "token_count": 512
       }
+    },
+    {
+      "version": "0.1.1",
+      "artifact": "v1/artifacts/thoughtbot/security/0.1.1/thoughtbot-security-0.1.1.praypkg",
+      "artifact_hash": "sha256:020199c8e0afab8c1ffca5b4ea54861b78824b41b3b2df6df23dabcea494199c",
+      "tree_hash": "sha256:d1ee522a47710a008c20f55be5fca2ef5aaea199043a6aa78352528808684d75",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance",
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798129266,
+      "signature": "sha256:cb5a027001f6bf4cf2fd5c887b74cfae26b9226b4733e86bbd859012de9582a0",
+      "derived_metadata": {
+        "summary": "thoughtbot security guide as pray fragment and skill — Converted from thoughtbot/guides/security.",
+        "topics": [
+          "security",
+          "thoughtbot",
+          "https",
+          "threat",
+          "modeling"
+        ],
+        "categories": [
+          "automation",
+          "documentation",
+          "security"
+        ],
+        "possible_effects": [
+          "clarifies usage",
+          "surfaces trust-sensitive behavior",
+          "reduces manual steps"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              46,
+              27,
+              35,
+              36,
+              35,
+              47,
+              30,
+              21,
+              28,
+              10,
+              35,
+              18,
+              39,
+              37,
+              40,
+              28
+            ]
+          }
+        ],
+        "file_count": 7,
+        "character_count": 36042,
+        "token_count": 512
+      }
     }
   ]
 }

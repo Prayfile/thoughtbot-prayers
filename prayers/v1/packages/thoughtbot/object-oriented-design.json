@@ -64,6 +64,70 @@
         "character_count": 1922,
         "token_count": 200
       }
+    },
+    {
+      "version": "0.1.1",
+      "artifact": "v1/artifacts/thoughtbot/object-oriented-design/0.1.1/thoughtbot-object-oriented-design-0.1.1.praypkg",
+      "artifact_hash": "sha256:2bc8c1d2a2b704fe2781c8606c910acd08769fd9804da49c4ffc2e4c13714f12",
+      "tree_hash": "sha256:31286f914596bf12a53838d93f089739096eb97f0c7efddfd44a865057ddfe43",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance",
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798129266,
+      "signature": "sha256:c76c1abcd6bffe99eb5ff5239c074c58cc8d5d490d5afaf6deaf963e382e093a",
+      "derived_metadata": {
+        "summary": "thoughtbot object-oriented-design guide as pray fragment and skill — Converted from thoughtbot/guides/object-oriented-design.",
+        "topics": [
+          "object",
+          "thoughtbot",
+          "design",
+          "oriented",
+          "prefer"
+        ],
+        "categories": [
+          "automation",
+          "documentation",
+          "security"
+        ],
+        "possible_effects": [
+          "clarifies usage",
+          "surfaces trust-sensitive behavior",
+          "reduces manual steps"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              31,
+              13,
+              18,
+              16,
+              8,
+              15,
+              5,
+              28,
+              8,
+              23,
+              8,
+              10,
+              19,
+              5,
+              26,
+              13
+            ]
+          }
+        ],
+        "file_count": 5,
+        "character_count": 2465,
+        "token_count": 246
+      }
     }
   ]
 }

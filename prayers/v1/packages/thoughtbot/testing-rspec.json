@@ -66,6 +66,72 @@
         "character_count": 12303,
         "token_count": 512
       }
+    },
+    {
+      "version": "0.1.1",
+      "artifact": "v1/artifacts/thoughtbot/testing-rspec/0.1.1/thoughtbot-testing-rspec-0.1.1.praypkg",
+      "artifact_hash": "sha256:3221b6e0cd39aefcd298f8f3af067decb82b57eda2f4e5df7bec61c362590f6e",
+      "tree_hash": "sha256:6e20d885bc88ad3d67a158617b76c04ffcdcbc010c4a1a0645a454782aa6ffbf",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance",
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798129266,
+      "signature": "sha256:9bb38707a62066a9a226740ed12d5304979380b5476024e277b2ad11eb99ad0d",
+      "derived_metadata": {
+        "summary": "thoughtbot testing-rspec guide as pray fragment and skill — Converted from thoughtbot/guides/testing-rspec.",
+        "topics": [
+          "rspec",
+          "thoughtbot",
+          "describe",
+          "avoid",
+          "spec"
+        ],
+        "categories": [
+          "automation",
+          "documentation",
+          "security",
+          "testing"
+        ],
+        "possible_effects": [
+          "clarifies usage",
+          "improves validation",
+          "surfaces trust-sensitive behavior",
+          "reduces manual steps"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              67,
+              26,
+              44,
+              18,
+              42,
+              33,
+              24,
+              21,
+              29,
+              33,
+              21,
+              42,
+              23,
+              12,
+              33,
+              44
+            ]
+          }
+        ],
+        "file_count": 9,
+        "character_count": 12846,
+        "token_count": 512
+      }
     }
   ]
 }

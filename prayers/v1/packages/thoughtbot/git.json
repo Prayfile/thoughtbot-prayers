@@ -62,6 +62,68 @@
         "character_count": 4847,
         "token_count": 512
       }
+    },
+    {
+      "version": "0.1.1",
+      "artifact": "v1/artifacts/thoughtbot/git/0.1.1/thoughtbot-git-0.1.1.praypkg",
+      "artifact_hash": "sha256:4049d348fc51bd7da75e7bddc20b7e9e96247bc3af3d464c055858cd869b2ad9",
+      "tree_hash": "sha256:fa70b08227cf4efe5959b5fc94001dc051d6b2b990c055b0685d2e0d6f4857d7",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance",
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798129266,
+      "signature": "sha256:795bd9ef89fa0d7b170ddb102d0fcccd3cc82bae0677a4f56eee599a95922939",
+      "derived_metadata": {
+        "summary": "thoughtbot git guide as pray fragment and skill — Converted from thoughtbot/guides/git.",
+        "topics": [
+          "commit",
+          "thoughtbot",
+          "rebase",
+          "pull",
+          "branch"
+        ],
+        "categories": [
+          "automation",
+          "documentation"
+        ],
+        "possible_effects": [
+          "clarifies usage",
+          "reduces manual steps"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              59,
+              28,
+              37,
+              43,
+              24,
+              65,
+              28,
+              35,
+              30,
+              20,
+              21,
+              20,
+              21,
+              30,
+              20,
+              31
+            ]
+          }
+        ],
+        "file_count": 5,
+        "character_count": 5390,
+        "token_count": 512
+      }
     }
   ]
 }

@@ -62,6 +62,68 @@
         "character_count": 36459,
         "token_count": 512
       }
+    },
+    {
+      "version": "0.1.1",
+      "artifact": "v1/artifacts/thoughtbot/ruby/0.1.1/thoughtbot-ruby-0.1.1.praypkg",
+      "artifact_hash": "sha256:3aec7d33ff73c570d18130f59a0d3680ecfff3f87cb411f7954199e48fae62a9",
+      "tree_hash": "sha256:fac0bbabf8bb662e47d1c7b9c4ba40c24d93ff098aec0c9b1ed9331838bd3604",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance",
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798129266,
+      "signature": "sha256:af857f2be18c9b323fa43575191dd167a99797b71f0750bf350fc59b0c271207",
+      "derived_metadata": {
+        "summary": "thoughtbot ruby guide as pray fragment and skill — Converted from thoughtbot/guides/ruby.",
+        "topics": [
+          "ruby",
+          "thoughtbot",
+          "prefer",
+          "guide",
+          "method"
+        ],
+        "categories": [
+          "automation",
+          "documentation"
+        ],
+        "possible_effects": [
+          "clarifies usage",
+          "reduces manual steps"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              48,
+              18,
+              28,
+              19,
+              37,
+              32,
+              27,
+              31,
+              33,
+              49,
+              24,
+              47,
+              34,
+              16,
+              31,
+              38
+            ]
+          }
+        ],
+        "file_count": 11,
+        "character_count": 37002,
+        "token_count": 512
+      }
     }
   ]
 }

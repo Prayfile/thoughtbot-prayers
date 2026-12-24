@@ -1,6 +1,6 @@
 Package::Specification.new do |spec|
   spec.name = "thoughtbot/software-processes"
-  spec.version = "0.1.0"
+  spec.version = "0.1.1"
   spec.summary = "thoughtbot software processes guide as pray fragment and skill"
   spec.description = "Converted from thoughtbot/guides/software_processes."
   spec.authors = ["thoughtbot", "Prayfile"]
@@ -10,6 +10,7 @@ Package::Specification.new do |spec|
   spec.source_code_uri = "https://github.com/thoughtbot/guides/tree/main/software_processes"
   spec.prayfile_version = ">= 1.27"
   spec.files = [
+    "LICENSE",
     "README.md",
     "exports/guidance.md",
     "skills/thoughtbot-software-processes/SKILL.md",

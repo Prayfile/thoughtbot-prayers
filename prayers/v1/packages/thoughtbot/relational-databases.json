@@ -62,6 +62,68 @@
         "character_count": 1728,
         "token_count": 170
       }
+    },
+    {
+      "version": "0.1.1",
+      "artifact": "v1/artifacts/thoughtbot/relational-databases/0.1.1/thoughtbot-relational-databases-0.1.1.praypkg",
+      "artifact_hash": "sha256:6a359f5c6d2244c12c935138768d8deea71b4bb3c91a3cf588c3d8f391e8c83e",
+      "tree_hash": "sha256:414bd5581087f51918d830e265129ef738c5126e51573060af4e6c35fd5e1759",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance",
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798129266,
+      "signature": "sha256:8534c1e5ec6300dffddeb3283df0fe7dbed3dc6bb10111eaa49e5c39dbadfd29",
+      "derived_metadata": {
+        "summary": "thoughtbot relational-databases guide as pray fragment and skill — Converted from thoughtbot/guides/relational-databases.",
+        "topics": [
+          "thoughtbot",
+          "databases",
+          "relational",
+          "guide",
+          "skill"
+        ],
+        "categories": [
+          "automation",
+          "documentation"
+        ],
+        "possible_effects": [
+          "clarifies usage",
+          "reduces manual steps"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              30,
+              13,
+              17,
+              11,
+              25,
+              11,
+              6,
+              11,
+              9,
+              7,
+              8,
+              11,
+              13,
+              19,
+              17,
+              8
+            ]
+          }
+        ],
+        "file_count": 5,
+        "character_count": 2271,
+        "token_count": 216
+      }
     }
   ]
 }

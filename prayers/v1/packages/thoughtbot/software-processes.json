@@ -62,6 +62,68 @@
         "character_count": 7355,
         "token_count": 512
       }
+    },
+    {
+      "version": "0.1.1",
+      "artifact": "v1/artifacts/thoughtbot/software-processes/0.1.1/thoughtbot-software-processes-0.1.1.praypkg",
+      "artifact_hash": "sha256:150778eceb64468dfbb23158f4287a1ebcc42e78fd97031495169cd5e16a609e",
+      "tree_hash": "sha256:22e4c542e8b2ed53c5e689441db8a8815de572c8d2b96095602bcceb6bf0eb9f",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance",
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798129266,
+      "signature": "sha256:f54e934b4c1b4dc19529fcc987d6ec077d6bc85e6ade129e29903de10069d380",
+      "derived_metadata": {
+        "summary": "thoughtbot software processes guide as pray fragment and skill — Converted from thoughtbot/guides/software_processes.",
+        "topics": [
+          "processes",
+          "that",
+          "thoughtbot",
+          "will",
+          "software"
+        ],
+        "categories": [
+          "automation",
+          "documentation"
+        ],
+        "possible_effects": [
+          "clarifies usage",
+          "reduces manual steps"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              44,
+              29,
+              36,
+              22,
+              25,
+              40,
+              23,
+              19,
+              22,
+              38,
+              24,
+              42,
+              51,
+              36,
+              40,
+              21
+            ]
+          }
+        ],
+        "file_count": 5,
+        "character_count": 7898,
+        "token_count": 512
+      }
     }
   ]
 }

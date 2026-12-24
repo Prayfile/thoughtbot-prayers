@@ -62,6 +62,68 @@
         "character_count": 915,
         "token_count": 90
       }
+    },
+    {
+      "version": "0.1.1",
+      "artifact": "v1/artifacts/thoughtbot/python/0.1.1/thoughtbot-python-0.1.1.praypkg",
+      "artifact_hash": "sha256:daaa6b5eed58973510e10fd1ca5df8e37644b56e420428ab3ee63237b3598a78",
+      "tree_hash": "sha256:18dbeb1cd1f31b5c5c2d8b0a263aef47457ee30ea3f5c87606b0ec346abcb6ad",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance",
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798129266,
+      "signature": "sha256:e890c7e227ad80120153b3acf2fc9e132102ec4a0d12ddd398e1697633395839",
+      "derived_metadata": {
+        "summary": "thoughtbot python guide as pray fragment and skill — Converted from thoughtbot/guides/python.",
+        "topics": [
+          "thoughtbot",
+          "python",
+          "guide",
+          "skill",
+          "pray"
+        ],
+        "categories": [
+          "automation",
+          "documentation"
+        ],
+        "possible_effects": [
+          "clarifies usage",
+          "reduces manual steps"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              23,
+              15,
+              11,
+              12,
+              6,
+              7,
+              5,
+              5,
+              6,
+              5,
+              6,
+              7,
+              11,
+              5,
+              5,
+              7
+            ]
+          }
+        ],
+        "file_count": 5,
+        "character_count": 1458,
+        "token_count": 136
+      }
     }
   ]
 }

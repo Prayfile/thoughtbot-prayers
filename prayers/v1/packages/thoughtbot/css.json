@@ -62,6 +62,68 @@
         "character_count": 21801,
         "token_count": 512
       }
+    },
+    {
+      "version": "0.1.1",
+      "artifact": "v1/artifacts/thoughtbot/css/0.1.1/thoughtbot-css-0.1.1.praypkg",
+      "artifact_hash": "sha256:f06766ae268a15dcbe941599db63134ce0778755abc2204b91af9ce10792c9b2",
+      "tree_hash": "sha256:67af77f1c762e90d26cdc633c16241c54756ac4cb7d5dc8525bf044ee069ada4",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance",
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798129266,
+      "signature": "sha256:d4cb1ea3e61c91a32cf36c9f78d271c9235ec3808cf6da2a6e8ee6c595a41fcb",
+      "derived_metadata": {
+        "summary": "thoughtbot css guide as pray fragment and skill — Converted from thoughtbot/guides/css.",
+        "topics": [
+          "thoughtbot",
+          "guide",
+          "project",
+          "pseudo",
+          "when"
+        ],
+        "categories": [
+          "automation",
+          "documentation"
+        ],
+        "possible_effects": [
+          "clarifies usage",
+          "reduces manual steps"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              52,
+              26,
+              24,
+              42,
+              41,
+              32,
+              21,
+              42,
+              29,
+              35,
+              23,
+              33,
+              38,
+              16,
+              27,
+              31
+            ]
+          }
+        ],
+        "file_count": 5,
+        "character_count": 22344,
+        "token_count": 512
+      }
     }
   ]
 }

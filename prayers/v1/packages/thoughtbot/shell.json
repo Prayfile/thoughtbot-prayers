@@ -62,6 +62,68 @@
         "character_count": 5731,
         "token_count": 462
       }
+    },
+    {
+      "version": "0.1.1",
+      "artifact": "v1/artifacts/thoughtbot/shell/0.1.1/thoughtbot-shell-0.1.1.praypkg",
+      "artifact_hash": "sha256:d0adf977df5080369d7f9c7304b0c2a0d1d8fade3896737046928f12bab33437",
+      "tree_hash": "sha256:764bbf4a49ae04343a876cc337a8739a551c794fd292d562e479ba7ae045c923",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance",
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798129266,
+      "signature": "sha256:066c55f34d217997cdff965d4d88a3beb04bbd233502be617d8c3a2bfe37373e",
+      "derived_metadata": {
+        "summary": "thoughtbot shell guide as pray fragment and skill — Converted from thoughtbot/guides/shell.",
+        "topics": [
+          "prefer",
+          "thoughtbot",
+          "grep",
+          "variables",
+          "shell"
+        ],
+        "categories": [
+          "automation",
+          "documentation"
+        ],
+        "possible_effects": [
+          "clarifies usage",
+          "reduces manual steps"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              48,
+              32,
+              30,
+              16,
+              26,
+              23,
+              31,
+              54,
+              28,
+              23,
+              48,
+              29,
+              29,
+              20,
+              35,
+              36
+            ]
+          }
+        ],
+        "file_count": 5,
+        "character_count": 6274,
+        "token_count": 508
+      }
     }
   ]
 }
