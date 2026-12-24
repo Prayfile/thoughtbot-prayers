@@ -1,0 +1,30 @@
+Package::Specification.new do |spec|
+  spec.name = "prayfile/thoughtbot-relational-databases"
+  spec.version = "0.1.0"
+  spec.summary = "thoughtbot relational-databases guide as pray fragment and skill"
+  spec.description = "Converted from thoughtbot/guides/relational-databases."
+  spec.authors = ["thoughtbot", "Prayfile"]
+  spec.maintainers = ["Prayfile"]
+  spec.license = "CC-BY-3.0"
+  spec.homepage = "https://github.com/Prayfile/thoughtbot-prayers"
+  spec.source_code_uri = "https://github.com/thoughtbot/guides/tree/main/relational-databases"
+  spec.prayfile_version = ">= 1.27"
+  spec.files = [
+    "README.md",
+    "exports/guidance.md",
+    "skills/thoughtbot-relational-databases/SKILL.md",
+    "skills/thoughtbot-relational-databases/references/guide.md"
+  ]
+  spec.exports = {
+    "guidance" => {
+      type: "fragment",
+      path: "exports/guidance.md",
+      summary: "Standing thoughtbot relational-databases rules"
+    },
+    "skill" => {
+      type: "folder",
+      path: "skills/thoughtbot-relational-databases",
+      summary: "Full thoughtbot relational-databases guide, samples, and workflows"
+    }
+  }
+end

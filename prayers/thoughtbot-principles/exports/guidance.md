@@ -1,0 +1,50 @@
+## thoughtbot principles
+
+- Be consistent;
+- Avoid means do not do it unless there is a good reason;
+- Do not means there is never a good reason;
+- Prefer indicates a better option and its alternative;
+- Be consistent;
+- Don't rewrite existing code to follow this guide;
+- Don't violate a guideline without a good reason;
+- A reason is good when you can convince a teammate;
+- "Avoid" means don't do it unless you have good reason;
+- "Don't" means there's never a good reason;
+- "Prefer" indicates a better option and its alternative to watch out for;
+- "Use" is a positive instruction;
+- thoughtbot Tech Stack;
+- General;
+- Code Review;
+- Open Source;
+- Product Review;
+- Accessibility;
+- Data;
+- Email;
+- Object-Oriented Design;
+- Security;
+- Web;
+- Web Performance;
+- Production;
+- Bash;
+- CSS;
+- ERB;
+- HTML;
+- JavaScript & TypeScript;
+- Python;
+- Ruby;
+- Sass;
+- Shell;
+- Swift;
+- Android;
+- iOS;
+- Rails;
+- React;
+- React Native;
+- Testing with Jest;
+- Testing with RSpec;
+- Git;
+- GraphQL;
+- Postgres;
+- Relational Databases;
+
+Related: procedures, examples, and source rationale live in the `thoughtbot-principles` skill.

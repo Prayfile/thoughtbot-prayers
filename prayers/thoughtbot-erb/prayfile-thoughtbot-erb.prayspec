@@ -1,0 +1,31 @@
+Package::Specification.new do |spec|
+  spec.name = "prayfile/thoughtbot-erb"
+  spec.version = "0.1.0"
+  spec.summary = "thoughtbot erb guide as pray fragment and skill"
+  spec.description = "Converted from thoughtbot/guides/erb."
+  spec.authors = ["thoughtbot", "Prayfile"]
+  spec.maintainers = ["Prayfile"]
+  spec.license = "CC-BY-3.0"
+  spec.homepage = "https://github.com/Prayfile/thoughtbot-prayers"
+  spec.source_code_uri = "https://github.com/thoughtbot/guides/tree/main/erb"
+  spec.prayfile_version = ">= 1.27"
+  spec.files = [
+    "README.md",
+    "exports/guidance.md",
+    "skills/thoughtbot-erb/SKILL.md",
+    "skills/thoughtbot-erb/examples/sample.html.erb",
+    "skills/thoughtbot-erb/references/guide.md"
+  ]
+  spec.exports = {
+    "guidance" => {
+      type: "fragment",
+      path: "exports/guidance.md",
+      summary: "Standing thoughtbot erb rules"
+    },
+    "skill" => {
+      type: "folder",
+      path: "skills/thoughtbot-erb",
+      summary: "Full thoughtbot erb guide, samples, and workflows"
+    }
+  }
+end

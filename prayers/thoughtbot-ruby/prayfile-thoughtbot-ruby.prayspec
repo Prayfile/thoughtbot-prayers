@@ -1,0 +1,36 @@
+Package::Specification.new do |spec|
+  spec.name = "prayfile/thoughtbot-ruby"
+  spec.version = "0.1.0"
+  spec.summary = "thoughtbot ruby guide as pray fragment and skill"
+  spec.description = "Converted from thoughtbot/guides/ruby."
+  spec.authors = ["thoughtbot", "Prayfile"]
+  spec.maintainers = ["Prayfile"]
+  spec.license = "CC-BY-3.0"
+  spec.homepage = "https://github.com/Prayfile/thoughtbot-prayers"
+  spec.source_code_uri = "https://github.com/thoughtbot/guides/tree/main/ruby"
+  spec.prayfile_version = ">= 1.27"
+  spec.files = [
+    "README.md",
+    "exports/guidance.md",
+    "skills/thoughtbot-ruby/SKILL.md",
+    "skills/thoughtbot-ruby/examples/.rubocop.yml",
+    "skills/thoughtbot-ruby/examples/sample_1.rb",
+    "skills/thoughtbot-ruby/examples/sample_2.rb",
+    "skills/thoughtbot-ruby/references/Limit-use-of-conditional-modifiers-to-short-simple-cases.md",
+    "skills/thoughtbot-ruby/references/Use-an-opinionated-set-of-rules-for-Rubocop.md",
+    "skills/thoughtbot-ruby/references/guide.md",
+    "skills/thoughtbot-ruby/workflows/release_a_ruby_gem.md"
+  ]
+  spec.exports = {
+    "guidance" => {
+      type: "fragment",
+      path: "exports/guidance.md",
+      summary: "Standing thoughtbot ruby rules"
+    },
+    "skill" => {
+      type: "folder",
+      path: "skills/thoughtbot-ruby",
+      summary: "Full thoughtbot ruby guide, samples, and workflows"
+    }
+  }
+end

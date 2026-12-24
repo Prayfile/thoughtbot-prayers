@@ -1,0 +1,30 @@
+Package::Specification.new do |spec|
+  spec.name = "prayfile/thoughtbot-bash"
+  spec.version = "0.1.0"
+  spec.summary = "thoughtbot bash guide as pray fragment and skill"
+  spec.description = "Converted from thoughtbot/guides/bash."
+  spec.authors = ["thoughtbot", "Prayfile"]
+  spec.maintainers = ["Prayfile"]
+  spec.license = "CC-BY-3.0"
+  spec.homepage = "https://github.com/Prayfile/thoughtbot-prayers"
+  spec.source_code_uri = "https://github.com/thoughtbot/guides/tree/main/bash"
+  spec.prayfile_version = ">= 1.27"
+  spec.files = [
+    "README.md",
+    "exports/guidance.md",
+    "skills/thoughtbot-bash/SKILL.md",
+    "skills/thoughtbot-bash/references/guide.md"
+  ]
+  spec.exports = {
+    "guidance" => {
+      type: "fragment",
+      path: "exports/guidance.md",
+      summary: "Standing thoughtbot bash rules"
+    },
+    "skill" => {
+      type: "folder",
+      path: "skills/thoughtbot-bash",
+      summary: "Full thoughtbot bash guide, samples, and workflows"
+    }
+  }
+end

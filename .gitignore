@@ -1,3 +1,5 @@
-.obsidian
-
-node_modules
+.pray/
+.agents/
+Prayfile.lock
+AGENTS.md
+*.praypkg

@@ -1,0 +1,50 @@
+## thoughtbot css
+
+- These thoughtbot guidelines apply when the project follows thoughtbot style;
+- Do not rewrite existing code only to match this guide;
+- Do not violate a guideline without a reason a teammate can accept;
+- Document the project's CSS architecture (the README, component library or style guide are good places to do this), including things such as:;
+- Organization of stylesheet directories and CSS files;
+- Selector naming convention;
+- Code linting tools and configuration;
+- Browser support;
+- Use double colon syntax for pseudo-elements (`::after`), single colon for pseudo-classes (`:hover`);
+- Vendor prefixes are rarely needed for modern browsers. If a project requires legacy browser support, consider automating prefixes via a build tool rather than maintaining them by hand;
+- Prefer native CSS over preprocessors like SCSS;
+- Lightning CSS is fast, modern, and light;
+- cssbundling-rails and PostCSS for Rails projects (Roux has a setup guide);
+- Dart Sass with `@use` if your project already uses Sass;
+- A `--property--variant` naming convention works well: e.g. `--color--primary`, `--space--large`, `--font-size--small`;
+- Mapping primitive values to semantic names makes tokens more meaningful at the point of use, and easier to theme:;
+- Dark mode overrides work naturally inside `:root` using the same semantic names, keeping light and dark values co-located:;
+- Start with the smallest viewport and layer upward with `min-width`;
+- Prefer `em` units over `px` so breakpoints respect user font size preferences;
+- Create breakpoints where the content starts to feel awkward, rather than targeting specific devices;
+- You can use fluid typography for larger headings or display type;
+- Most body and UI copy should normally default to a static size (not fluid);
+- Body text should be at least `1rem` (or `16px` equivalent) at its smallest;
+- Avoid setting `font-size` in `px` on the `html` or `body` element as it overrides;
+- When using `clamp()` for fluid type, the first argument acts as the floor;
+- Make sure it's never smaller than `1rem` for reading-level text:;
+- Prefer `pretty` as a general default for headings because it prevents orphaned words at the end of a block and works well at any length;
+- It is still however, not fully supported as of writing this guide;
+- `balance` is a fine fallback for browsers that don't support `pretty`;
+- The spec gives browsers latitude in how they implement these algorithms, so Chrome and Safari may produce slightly different line breaks for the same text;
+- Avoid shorthand properties when setting a single value: `background-color: #ff0000` rather than `background: #ff0000`;
+- Shorthand itself can obscure your intentions, so err on the side of longhand for most properties;
+- Use `/* */` for comment blocks;
+- Keeping files under 100 lines makes them easier to scan; split larger files into focused partials;
+- Avoid ID selectors;
+- Avoid over-qualifying selectors (e.g. `h1.page-title`) unless the element type is semantically meaningful to the rule;
+- `:where()` is useful for resets and defaults because it carries zero specificity, making overrides straightforward:;
+- Use lowercase and hyphens (kebab-case) for class names and custom properties: `block-name`,;
+- BEM is a reasonable default for a naming system within your CSS structure;
+- Regardless, be consistent with whatever naming convention the project is already using. Introducing a new system (like BEM) mid-project tends to create inconsistency rather than clarity;
+- Avoid concatenating selector names with `&` (e.g. `&__child`) as it makes class names harder to search for in the codebase;
+- An exception is using `&` with pseudo-classes (e.g. `&:hover`) and pseudo-elements (e.g `&::after`);
+- A `.u-` prefix for utility classes helps distinguish them from component selectors: e.g. `.u-visually-hidden`;
+- Keep nesting to a maximum of 3 levels deep when possible;
+- Favor nesting for pseudo-classes, pseudo-elements, media queries, and feature queries;
+- Err on the side of unnesting elements if they can be specified in other ways (e.g. naming);
+
+Related: procedures, examples, and source rationale live in the `thoughtbot-css` skill.

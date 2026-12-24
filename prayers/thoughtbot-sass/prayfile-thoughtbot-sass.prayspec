@@ -1,0 +1,30 @@
+Package::Specification.new do |spec|
+  spec.name = "prayfile/thoughtbot-sass"
+  spec.version = "0.1.0"
+  spec.summary = "thoughtbot sass guide as pray fragment and skill"
+  spec.description = "Converted from thoughtbot/guides/sass."
+  spec.authors = ["thoughtbot", "Prayfile"]
+  spec.maintainers = ["Prayfile"]
+  spec.license = "CC-BY-3.0"
+  spec.homepage = "https://github.com/Prayfile/thoughtbot-prayers"
+  spec.source_code_uri = "https://github.com/thoughtbot/guides/tree/main/sass"
+  spec.prayfile_version = ">= 1.27"
+  spec.files = [
+    "README.md",
+    "exports/guidance.md",
+    "skills/thoughtbot-sass/SKILL.md",
+    "skills/thoughtbot-sass/references/guide.md"
+  ]
+  spec.exports = {
+    "guidance" => {
+      type: "fragment",
+      path: "exports/guidance.md",
+      summary: "Standing thoughtbot sass rules"
+    },
+    "skill" => {
+      type: "folder",
+      path: "skills/thoughtbot-sass",
+      summary: "Full thoughtbot sass guide, samples, and workflows"
+    }
+  }
+end

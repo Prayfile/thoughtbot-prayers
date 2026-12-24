@@ -1,0 +1,32 @@
+Package::Specification.new do |spec|
+  spec.name = "prayfile/thoughtbot-javascript-typescript"
+  spec.version = "0.1.0"
+  spec.summary = "thoughtbot javascript-typescript guide as pray fragment and skill"
+  spec.description = "Converted from thoughtbot/guides/javascript-typescript."
+  spec.authors = ["thoughtbot", "Prayfile"]
+  spec.maintainers = ["Prayfile"]
+  spec.license = "CC-BY-3.0"
+  spec.homepage = "https://github.com/Prayfile/thoughtbot-prayers"
+  spec.source_code_uri = "https://github.com/thoughtbot/guides/tree/main/javascript-typescript"
+  spec.prayfile_version = ">= 1.27"
+  spec.files = [
+    "README.md",
+    "exports/guidance.md",
+    "skills/thoughtbot-javascript-typescript/SKILL.md",
+    "skills/thoughtbot-javascript-typescript/examples/.eslintrc.json",
+    "skills/thoughtbot-javascript-typescript/examples/sample.js",
+    "skills/thoughtbot-javascript-typescript/references/guide.md"
+  ]
+  spec.exports = {
+    "guidance" => {
+      type: "fragment",
+      path: "exports/guidance.md",
+      summary: "Standing thoughtbot javascript-typescript rules"
+    },
+    "skill" => {
+      type: "folder",
+      path: "skills/thoughtbot-javascript-typescript",
+      summary: "Full thoughtbot javascript-typescript guide, samples, and workflows"
+    }
+  }
+end

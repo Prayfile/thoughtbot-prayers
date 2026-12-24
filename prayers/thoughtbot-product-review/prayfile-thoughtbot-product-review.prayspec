@@ -1,0 +1,30 @@
+Package::Specification.new do |spec|
+  spec.name = "prayfile/thoughtbot-product-review"
+  spec.version = "0.1.0"
+  spec.summary = "thoughtbot product-review guide as pray fragment and skill"
+  spec.description = "Converted from thoughtbot/guides/product-review."
+  spec.authors = ["thoughtbot", "Prayfile"]
+  spec.maintainers = ["Prayfile"]
+  spec.license = "CC-BY-3.0"
+  spec.homepage = "https://github.com/Prayfile/thoughtbot-prayers"
+  spec.source_code_uri = "https://github.com/thoughtbot/guides/tree/main/product-review"
+  spec.prayfile_version = ">= 1.27"
+  spec.files = [
+    "README.md",
+    "exports/guidance.md",
+    "skills/thoughtbot-product-review/SKILL.md",
+    "skills/thoughtbot-product-review/references/guide.md"
+  ]
+  spec.exports = {
+    "guidance" => {
+      type: "fragment",
+      path: "exports/guidance.md",
+      summary: "Standing thoughtbot product-review rules"
+    },
+    "skill" => {
+      type: "folder",
+      path: "skills/thoughtbot-product-review",
+      summary: "Full thoughtbot product-review guide, samples, and workflows"
+    }
+  }
+end

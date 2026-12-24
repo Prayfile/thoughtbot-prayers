@@ -1,0 +1,44 @@
+## thoughtbot tech stack
+
+- These thoughtbot guidelines apply when the project follows thoughtbot style;
+- Do not rewrite existing code only to match this guide;
+- Do not violate a guideline without a reason a teammate can accept;
+- Use server-rendered HTML when possible as a UI layer;
+- Use React when building components with a client-side framework;
+- Use TypeScript when writing client-side code;
+- Avoid building single-page applications for the web;
+- When building a cross-platform mobile app that will be delivered via an app store, use React Native;
+- Use a schema to describe the shape of the inputs and outputs of an API endpoint;
+- Use Ruby on Rails for new applications;
+- Use Suspenders to generate new Rails applications and as a reference for preferred library choices;
+- Use Heroku with git deploys and pipelines for deploying applications;
+- Use test-driven development to ensure quality;
+- Use GitHub pull-requests to conduct peer code review;
+- Use continuous integration to ensure tests continue to pass;
+- Use a staging server to ensure new features work as expected before deploying to production;
+- Use Postgres to store most data;
+- Use Kafka when producing and consuming messages between services;
+- Use `ruby-kafka` by default when connecting to Kafka from Ruby applications;
+- Use services in the same Rails application for building data pipelines on top of Kafka;
+- Use Kotlin for writing native app code;
+- Use Gradle with Android Studio for building;
+- Use MVVM to model views;
+- Use Apollo when consuming a GraphQL API;
+- Use Swift for writing native app code;
+- Use Xcode and `xcodebuild` for building iOS apps;
+- Use `xcpretty` to format `xcodebuild` output;
+- Use Xcode automatic provisioning when possible;
+- Use UIKit with Storyboards and MVVM for creating UIs;
+- Use Dispatch and OperationQueue for concurrency;
+- Support VoiceOver and VoiceControl for accessibility;
+- Use Swift Package Manager for dependencies when possible;
+- Manually test on both iPhone and iPad to ensure the app is functional;
+- Work closely with designers on UI components;
+- Prefer standard UIKit components to custom views;
+- MapKit or Google Maps;
+- Core Location;
+- Core Bluetooth;
+- PhotoKit;
+- UserNotifications;
+
+Related: procedures, examples, and source rationale live in the `thoughtbot-tech-stack` skill.
